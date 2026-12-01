@@ -41,7 +41,7 @@ export const textMessageController = async (req, res) => {
 
         // Google Gemini API
         const completion = await openai.chat.completions.create({
-            model: "gemini-2.5-flash",
+            model: "gemini-3.8-flash",
             messages: [
                 {
                     role: "user",
